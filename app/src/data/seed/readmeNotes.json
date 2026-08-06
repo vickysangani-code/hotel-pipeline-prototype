@@ -1,0 +1,46 @@
+[
+  {
+    "label": "Hotel Pipeline Portal – Sanitized Eagle Hills Prototype Data",
+    "text": null
+  },
+  {
+    "label": "Purpose",
+    "text": "Safe sample workbook for use with Claude Code while developing the Hotel Pipeline portal prototype."
+  },
+  {
+    "label": "Developer",
+    "text": "Eagle Hills (kept only to demonstrate developer-level login and record filtering)."
+  },
+  {
+    "label": "Baseline period",
+    "text": "Q2-2026 approved baseline; the portal prototype can use Q3-2026 as the active update cycle."
+  },
+  {
+    "label": "Sanitization",
+    "text": "Hotel names, contact numbers, plot numbers, sector details, coordinates and map links are fictional demo values."
+  },
+  {
+    "label": "Dropdowns",
+    "text": "The List sheet is copied from the latest file provided and contains the approved validation lists."
+  },
+  {
+    "label": "Portal rule",
+    "text": "Owner Name should be populated from login and remain read-only."
+  },
+  {
+    "label": "Portal rule",
+    "text": "Opening Quarter should be derived automatically from Opening Month."
+  },
+  {
+    "label": "Portal rule",
+    "text": "Cancelled stage should require a cancellation reason and set status/completion to Not Applicable."
+  },
+  {
+    "label": "Portal rule",
+    "text": "Delayed status should require a delay reason."
+  },
+  {
+    "label": "Important",
+    "text": "Prototype/demo data only. Do not connect this workbook directly to DCT production systems or the data warehouse."
+  }
+]
